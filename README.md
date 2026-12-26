@@ -106,7 +106,7 @@ That's how I'd use it. Run it a few times, and fix what repeats first.
 - A teaspoon shaped like a stick.
 - "Hire me", before it had shown anything I'd made.
 
-None of those is on the usual list of signs. For that, there's 20 signs a website was made by AI.
+None of those is on the usual list of signs. For that, there's [Charles Liu's list of 20](https://www.instagram.com/reel/DgF9OjDxYKD/).
 
 ## What this doesn't prove
 
